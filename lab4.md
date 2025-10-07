@@ -9,3 +9,6 @@
 ### A Numbered List
 1. First step
 2. Second step
+
+## Andile Brandon Ndlovu's Contribution
+- Added my name and a new bullet point
